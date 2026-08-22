@@ -154,7 +154,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .community-card:hover .community-desc { opacity: 1; transform: none; }
 .community-arrow { font-size: 20px; transition: transform .3s; }
 .community-card:hover .community-arrow { transform: rotate(45deg); }
-.community-note { display: flex; justify-content: space-between; margin: 28px 0 0; font: 700 10px/1 var(--body); letter-spacing: .1em; }
+.community-more { margin: 0; padding: 20px 8px; border-bottom: 1px solid var(--ink); font: 400 clamp(23px, 4vw, 58px)/1 var(--display); letter-spacing: -.05em; color: var(--ink); opacity: .45; }
 
 .galaxy { min-height: 100vh; display: grid; grid-template-columns: .8fr 1.2fr; background: #0b1220; color: #fff; overflow: hidden; }
 .galaxy-copy { position: relative; z-index: 2; padding: clamp(65px, 7vw, 110px) var(--pad); }
@@ -268,8 +268,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .journey[data-phase="3"] .story-card-d { transform: translate(-18vw,-20vh) rotate(8deg); }
   .community-card { grid-template-columns: 40px 1fr 20px; min-height: 86px; gap: 8px; }
   .community-desc { display: none; }
-  .community-note { display: block; line-height: 1.6; }
-  .community-note span { display: block; }
   .galaxy-copy { padding-bottom: 0; }
   .galaxy-visual { min-height: 580px; }
   .program-heading { display: block; }

@@ -18,7 +18,7 @@ const eventData = {
     { name: "JBUG 佐賀", description: "プロジェクトを前に進める知恵を、職種を越えて共有する場。", color: "#c7d2fe" },
     { name: "CoderDojo", description: "子どもたちの『つくりたい』を応援するプログラミング道場。", color: "#a5f3fc" },
     { name: "GABAI Tech", description: "佐賀からテクノロジーの面白さを発信するローカルコミュニティ。", color: "#bfdbfe" },
-    { name: "LOW-CODE COMMUNITY", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#c7d2fe" }
+    { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#c7d2fe" }
   ],
   program: [
     { time: "10:00", name: "OPEN", type: "DOORS / HELLO" },
@@ -56,7 +56,9 @@ function renderCommunities() {
       <span class="community-desc">${community.description}</span>
       <span class="community-arrow" aria-hidden="true">↗</span>
     </a>
-  `).join("");
+  `).join("") + `
+    <p class="community-more reveal">and more...</p>
+  `;
 }
 
 function renderProgram() {
