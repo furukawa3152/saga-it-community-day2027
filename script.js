@@ -15,10 +15,9 @@ const eventData = {
   communities: [
     { name: "HAGAKURE PROGRAMMING塾", description: "つくる人が集まり、学びを持ち寄るプログラミングコミュニティ。", color: "#a5f3fc" },
     { name: "JAWS-UG 佐賀", description: "AWSをきっかけに、クラウドの知見と挑戦をつなぐユーザーグループ。", color: "#bfdbfe" },
-    { name: "JBUG 佐賀", description: "プロジェクトを前に進める知恵を、職種を越えて共有する場。", color: "#c7d2fe" },
-    { name: "CoderDojo", description: "子どもたちの『つくりたい』を応援するプログラミング道場。", color: "#a5f3fc" },
-    { name: "GABAI Tech", description: "佐賀からテクノロジーの面白さを発信するローカルコミュニティ。", color: "#bfdbfe" },
-    { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#c7d2fe" }
+    { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#c7d2fe" },
+    { name: "All IN GAS", description: "GAS・Google Workspace・AIを実践しながら学ぶ佐賀発のコミュニティ。", color: "#a5f3fc" },
+    { name: "SUITEN-粋天", description: "AIをテーマに、粋な会話で、切磋琢磨する空間。", color: "#bfdbfe" }
   ],
   program: [
     { time: "10:00", name: "OPEN", type: "DOORS / HELLO" },
