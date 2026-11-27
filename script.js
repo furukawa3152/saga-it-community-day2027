@@ -1,7 +1,7 @@
 // ---- EDITABLE EVENT DATA -------------------------------------------------
 const eventData = {
   name: "SAGA IT Community Day",
-  date: "2027 / TBA",
+  date: "2027 / 02 / 20",
   time: "TBA",
   venue: "SAGA CITY / TBA",
   address: "TBA",
@@ -13,11 +13,14 @@ const eventData = {
     contact: "#"
   },
   communities: [
-    { name: "HAGAKURE PROGRAMMING塾", description: "つくる人が集まり、学びを持ち寄るプログラミングコミュニティ。", color: "#a5f3fc" },
-    { name: "JAWS-UG 佐賀", description: "AWSをきっかけに、クラウドの知見と挑戦をつなぐユーザーグループ。", color: "#bfdbfe" },
-    { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#c7d2fe" },
     { name: "All IN GAS", description: "GAS・Google Workspace・AIを実践しながら学ぶ佐賀発のコミュニティ。", color: "#a5f3fc" },
-    { name: "SUITEN-粋天", description: "AIをテーマに、粋な会話で、切磋琢磨する空間。", color: "#bfdbfe" }
+    { name: "CDLE佐賀", description: "九州や佐賀を中心として活動を行うAIコミュニティ。G検定・E資格取得者だけでなく、全ての人を対象としたフラットに参加できる学びの場。", color: "#bfdbfe" },
+    { name: "HAGAKURE PROGRAMMING塾", description: "つくる人が集まり、学びを持ち寄るプログラミングコミュニティ。", color: "#c7d2fe" },
+    { name: "IX-Party", description: "佐賀県伊万里市の若手経営者を中心としたDX勉強会。", color: "#a5f3fc" },
+    { name: "JAWS-UG 佐賀", description: "AWSをきっかけに、クラウドの知見と挑戦をつなぐユーザーグループ。", color: "#bfdbfe" },
+    { name: "SUITEN-粋天", description: "AIをテーマに、粋な会話で、切磋琢磨する空間。", color: "#c7d2fe" },
+    { name: "エンジニア_伊万里", description: "伊万里市を中心に活動する、IT従事者の情報共有や交流等を目的としたコミュニティ。", color: "#a5f3fc" },
+    { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#bfdbfe" }
   ],
   program: [
     { time: "10:00", name: "OPEN", type: "DOORS / HELLO" },
