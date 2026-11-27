@@ -19,7 +19,7 @@ const eventData = {
     { name: "IX-Party", description: "佐賀県伊万里市の若手経営者を中心としたDX勉強会。", color: "#a5f3fc" },
     { name: "JAWS-UG 佐賀", description: "AWSをきっかけに、クラウドの知見と挑戦をつなぐユーザーグループ。", color: "#bfdbfe" },
     { name: "SUITEN-粋天", description: "AIをテーマに、粋な会話で、切磋琢磨する空間。", color: "#c7d2fe" },
-    { name: "エンジニア_伊万里", description: "伊万里市を中心に活動する、IT従事者の情報共有や交流等を目的としたコミュニティ。", color: "#a5f3fc" },
+    { name: "隣のエンジニア_伊万里", description: "伊万里市を中心に活動する、IT従事者の情報共有や交流等を目的としたコミュニティ。", color: "#a5f3fc" },
     { name: "ローコードツール勉強会", description: "アイデアを素早く形にする、ローコード実践者のつながり。", color: "#bfdbfe" }
   ],
   program: [
